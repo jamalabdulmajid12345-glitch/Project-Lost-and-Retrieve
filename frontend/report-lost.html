@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Lost Item - CampusFind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CampusFind</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="browse.html">Browse Items</a>
+            <a href="report-lost.html">Report Lost</a>
+            <a href="report-found.html">Report Found</a>
+        </nav>
+    </header>
+
+    <section class="report-section">
+        <h2>Report a Lost Item</h2>
+        <p>Fill in the details of your lost item below.</p>
+
+        <form class="report-form" method="POST" enctype="multipart/form-data">
+
+            <label for="item-name">Item Name</label>
+            <input type="text" id="item-name" name="item_name"
+                   placeholder="e.g. Black Wallet" required>
+
+            <label for="category">Category</label>
+            <select id="category" name="category" required>
+                <option value="">Select a category</option>
+                <option>Electronics</option>
+                <option>Wallets and Cards</option>
+                <option>Clothing</option>
+                <option>Keys</option>
+                <option>Bags</option>
+                <option>Others</option>
+            </select>
+
+            <label for="location">Last Seen Location</label>
+            <input type="text" id="location" name="location"
+                   placeholder="e.g. University Library" required>
+
+            <label for="date">Date Lost</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="description">Item Description</label>
+            <textarea id="description" name="description" rows="5"
+                      placeholder="Describe your lost item..." required></textarea>
+
+            <label for="image">Upload Image (Optional)</label>
+            <input type="file" id="image" name="image" accept="image/*">
+
+            <button type="submit">Submit Report</button>
+
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; CampusFind - Campus Lost & Found System</p>
+    </footer>
+
+</body>
+</html>
