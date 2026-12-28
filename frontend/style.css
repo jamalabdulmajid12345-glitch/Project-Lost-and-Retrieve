@@ -1,5 +1,5 @@
 
-/* Basic page settings */
+/* Basic page settings over here */
 * {
     margin: 0;
     padding: 0;
@@ -12,7 +12,7 @@ body {
     color: #333;
 }
 
-/* Navigation bar */
+/* Navigation bar right here*/
 header {
     background-color: white;
     padding: 20px 50px;
@@ -31,7 +31,7 @@ nav a {
     margin-left: 20px;
 }
 
-/* Welcome section */
+/* Welcome section here */
 .welcome {
     text-align: center;
     padding: 120px 20px;
@@ -67,3 +67,67 @@ footer {
     text-align: center;
     padding: 20px;
 }
+
+
+/* Report Lost Item Page */
+
+.report-section {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.report-section h2 {
+    text-align: center;
+    color: #1a2b49;
+}
+
+.report-section p {
+    text-align: center;
+    color: #555;
+}
+
+.report-form {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.report-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.report-form input,
+.report-form select,
+.report-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+.report-form textarea {
+    resize: vertical;
+}
+
+.report-form button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #1a2b49;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.report-form button:hover {
+    background-color: #30486b;
+}
+            
